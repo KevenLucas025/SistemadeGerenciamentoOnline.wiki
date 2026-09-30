@@ -217,6 +217,11 @@ O sistema continuará recebendo novas melhorias, correções e funcionalidades c
 
 ---
 
+
+
+<img width="750" height="500" alt="Sistema de Gerenciamento"
+src="https://github.com/user-attachments/assets/3f117180-4b90-4264-aaf9-f724d087cab6" />
+
 <div align="center">
 
 ### 🧠 Sistema de Gerenciamento Online
@@ -226,6 +231,3 @@ O sistema continuará recebendo novas melhorias, correções e funcionalidades c
 🐍 Python • 🌐 Django • 🗄️ PostgreSQL • 🎨 HTML/CSS • ⚡ JavaScript
 
 </div>
-
-<img width="750" height="500" alt="Sistema de Gerenciamento"
-src="https://github.com/user-attachments/assets/3f117180-4b90-4264-aaf9-f724d087cab6" />
